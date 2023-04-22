@@ -1,6 +1,5 @@
 Welcome to the bmstu-team-development wiki!
-# Тема проекта:
-Пиринговое приложение для игры в шахматы
+# Пиринговое приложение для игры в шахматы
 
 [Анализ рисков](https://github.com/kovkir/bmstu-team-development/wiki/%D0%90%D0%BD%D0%B0%D0%BB%D0%B8%D0%B7-%D1%80%D0%B8%D1%81%D0%BA%D0%BE%D0%B2)
 
