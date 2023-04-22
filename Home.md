@@ -7,3 +7,5 @@ Welcome to the bmstu-team-development wiki!
 
 [Регламенты кодирования](wiki/Регламенты-кодирования)
 
+[Анализ рисков](wiki/Команда)
+
